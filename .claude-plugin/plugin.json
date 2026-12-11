@@ -1,0 +1,12 @@
+{
+  "name": "zh-tw-writing",
+  "displayName": "zh-tw-writing 台灣繁體中文寫作",
+  "description": "讓 Claude 寫出台灣人讀起來順的繁體中文：修掉 AI 腔、翻譯腔，整理逐字稿時不把細節壓掉。附免安裝的掃描程式。",
+  "version": "1.0.0",
+  "author": { "name": "ncchen99", "url": "https://github.com/ncchen99" },
+  "homepage": "https://github.com/ncchen99/zh-tw-writing",
+  "repository": "https://github.com/ncchen99/zh-tw-writing",
+  "license": "MIT",
+  "keywords": ["chinese", "traditional-chinese", "zh-tw", "taiwan", "writing", "translation"],
+  "skills": ["./"]
+}

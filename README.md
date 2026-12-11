@@ -30,7 +30,19 @@
 
 ## 安裝
 
-Claude Code：
+Claude Code 外掛，一行裝好，之後會跟著更新：
+
+```text
+/plugin install zh-tw-writing --marketplace ncchen99/zh-tw-writing
+```
+
+用 [skills CLI](https://skills.sh) 裝，Claude Code、Cursor、GitHub Copilot、Gemini CLI 等都能用：
+
+```bash
+npx skills add ncchen99/zh-tw-writing
+```
+
+或直接 clone 到 Claude Code 的 skills 資料夾：
 
 ```bash
 git clone https://github.com/ncchen99/zh-tw-writing.git ~/.claude/skills/zh-tw-writing
@@ -99,6 +111,7 @@ python3 scripts/zh_lint.py 文章.md
 | `references/transcript-notes.md` | 把逐字稿、訪談、演講整理成筆記的做法 |
 | `scripts/zh_lint.py` | 掃描程式 |
 | `evals/` | 三個測試題 |
+| `.claude-plugin/` | Claude Code 外掛和 marketplace 設定 |
 
 ## 改成自己的習慣
 
